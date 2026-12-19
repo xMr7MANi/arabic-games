@@ -17,6 +17,14 @@
    "file": "games/unreal--helloneighbor2.json"
   },
   {
+   "key": "unity--risk",
+   "name": "RISK: Global Domination",
+   "engine": "unity",
+   "count": 932,
+   "updated": "2026-12-19",
+   "file": "games/unity--risk.json"
+  },
+  {
    "key": "unity--roadside-research",
    "name": "Roadside Research",
    "engine": "unity",
