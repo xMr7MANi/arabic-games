@@ -1,6 +1,14 @@
 {
  "games": [
   {
+   "key": "unity--cities2",
+   "name": "Cities Skylines II",
+   "engine": "unity",
+   "count": 975,
+   "updated": "2026-12-19",
+   "file": "games/unity--cities2.json"
+  },
+  {
    "key": "unreal--helloneighbor2",
    "name": "Hello Neighbor 2",
    "engine": "unreal",
