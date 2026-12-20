@@ -31,6 +31,14 @@
    "count": 932,
    "updated": "2026-12-19",
    "file": "games/unity--risk.json"
+  },
+  {
+   "key": "unity--roadside-research",
+   "name": "Roadside Research",
+   "engine": "unity",
+   "count": 2071,
+   "updated": "2026-12-20",
+   "file": "games/unity--roadside-research.json"
   }
  ]
 }
