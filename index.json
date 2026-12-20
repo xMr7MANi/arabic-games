@@ -9,6 +9,14 @@
    "file": "games/unity--cities2.json"
   },
   {
+   "key": "godot--domekeeper",
+   "name": "Dome Keeper Demo",
+   "engine": "godot",
+   "count": 1374,
+   "updated": "2026-12-20",
+   "file": "games/godot--domekeeper.json"
+  },
+  {
    "key": "unity--emily-is-away",
    "name": "Emily is Away",
    "engine": "unity",
