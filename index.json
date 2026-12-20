@@ -9,6 +9,14 @@
    "file": "games/unity--cities2.json"
   },
   {
+   "key": "unity--emily-is-away",
+   "name": "Emily is Away",
+   "engine": "unity",
+   "count": 84,
+   "updated": "2026-12-20",
+   "file": "games/unity--emily-is-away.json"
+  },
+  {
    "key": "unreal--helloneighbor2",
    "name": "Hello Neighbor 2",
    "engine": "unreal",
