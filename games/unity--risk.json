@@ -1247,8 +1247,13 @@
   "PROFILE": "الملف الشخصي",
   "Fixer Upper <color=#f9d949>+</color> Lil Larry <color=#f9d949>+</color> Sawblade": "مصلح المنازل <color=#f9d949>+</color> ليل لاري <color=#f9d949>+</color> سووبليد",
   "Processing...": "جاري المعالجة...",
-  "SAVE 50%": "وفر 50%"
+  "SAVE 50%": "وفر 50%",
+  "Sair do Jogo": "خروج من اللعبة",
+  "Game ID Title": "عنوان معرف اللعبة",
+  "No hay ofertas": "لا توجد عروض",
+  "Stadt am Fluss": "مدينة على النهر",
+  "Passa a Premium!": "الترقية إلى النسخة المدفوعة!"
  },
- "count": 1245,
+ "count": 1250,
  "updated": "2026-12-22"
 }
