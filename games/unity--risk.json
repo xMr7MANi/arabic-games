@@ -1236,8 +1236,19 @@
   "Items": "عناصر",
   "Level": "مستوى",
   "Music": "موسيقى",
-  "Retry": "إعادة المحاولة"
+  "Retry": "إعادة المحاولة",
+  "[5%] Loading Main Scene": "[5%] جاري تحميل المشهد الرئيسي",
+  "RISK is a trademark of Hasbro and is used with Permission. © 2026 Hasbro. All Rights Reserved.": "RISK هي علامة تجارية لشركة Hasbro وتُستخدم بإذن. © 2026 Hasbro. جميع الحقوق محفوظة.",
+  "Charging death rays...": "جارٍ شحن أشعة الموت...",
+  "Loading...": "جاري التحميل...",
+  "<material=Glober Heavy SDF Premium User Golden>General Swindel 25459</material>": "<material=Glober Heavy SDF Premium User Golden>جنرال سويندل 25459</material>",
+  "<color=#aaaaaa>Server:</color> Staging\n<color=#aaaaaa>Build:</color> 631\n<color=#aaaaaa>User:</color> 1234567\n<color=#aaaaaa>FPS:</color> 60.00\n<color=#aaaaaa>Ping:</color> 100ms": "<color=#aaaaaa>الخادم:</color> تجريبي\n<color=#aaaaaa>الإصدار:</color> 631\n<color=#aaaaaa>المستخدم:</color> 1234567\n<color=#aaaaaa>الإطارات في الثانية:</color> 60.00\n<color=#aaaaaa>زمن الانتقال:</color> 100 مللي ثانية",
+  "REMOVE": "إزالة",
+  "PROFILE": "الملف الشخصي",
+  "Fixer Upper <color=#f9d949>+</color> Lil Larry <color=#f9d949>+</color> Sawblade": "مصلح المنازل <color=#f9d949>+</color> ليل لاري <color=#f9d949>+</color> سووبليد",
+  "Processing...": "جاري المعالجة...",
+  "SAVE 50%": "وفر 50%"
  },
- "count": 1234,
+ "count": 1245,
  "updated": "2026-12-22"
 }
