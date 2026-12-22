@@ -9,6 +9,14 @@
    "file": "games/unity--cities2.json"
   },
   {
+   "key": "gamemaker--deltarune",
+   "name": "DELTARUNE (Chapter 1 & 2 DEMO)",
+   "engine": "gamemaker",
+   "count": 4745,
+   "updated": "2026-12-22",
+   "file": "games/gamemaker--deltarune.json"
+  },
+  {
    "key": "godot--domekeeper",
    "name": "Dome Keeper Demo",
    "engine": "godot",
