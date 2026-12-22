@@ -1252,8 +1252,22 @@
   "Game ID Title": "عنوان معرف اللعبة",
   "No hay ofertas": "لا توجد عروض",
   "Stadt am Fluss": "مدينة على النهر",
-  "Passa a Premium!": "الترقية إلى النسخة المدفوعة!"
+  "Passa a Premium!": "الترقية إلى النسخة المدفوعة!",
+  "Squinting at event horizons...": "التدقيق في أفاق الأحداث...",
+  "Are you sure?": "هل أنت متأكد؟",
+  "*Excludes licensed IP maps": "*لا يشمل الخرائط ذات الملكية الفكرية المرخصة",
+  "Viking Legends Map Pack": "حزمة خريطة أساطير الفايكنج",
+  "Play Ranked FFA Online": "العب تصنيف مجاني للجميع عبر الإنترنت",
+  "Connecting to Lobby": "جارٍ الاتصال بردهة اللعبة",
+  "All": "الكل",
+  "Default": "الافتراضي",
+  "13d 4h": "١٣ يوماً ٤ ساعات",
+  "OFF": "إيقاف",
+  "Tournament Organizers": "منظمو البطولات",
+  "Troops Killed: -": "عدد الجنود القتلى: -",
+  "Hard": "صعب",
+  "Classic": "كلاسيكي"
  },
- "count": 1250,
+ "count": 1264,
  "updated": "2026-12-22"
 }
