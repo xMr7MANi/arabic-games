@@ -1,0 +1,156 @@
+{
+ "schema": 2,
+ "id": "8fc4b014b4187d326b720507763a4590867fb655f32a7c5e861069b3e53f0d6b",
+ "project": {
+  "name": "اختبار تقني للتعاون — ليس لعبة",
+  "version": "1.0",
+  "filename": "community-fixture.json",
+  "source_hash": "2322762dfc92ddef915a8bf958a935ad2a176afb7ed251341a6f83e7d8550b61",
+  "engine": "test"
+ },
+ "manifest": [
+  {
+   "id": "0",
+   "key": [
+    "new"
+   ],
+   "source": "New game",
+   "context": ""
+  },
+  {
+   "id": "1",
+   "key": [
+    "continue"
+   ],
+   "source": "Continue",
+   "context": ""
+  },
+  {
+   "id": "2",
+   "key": [
+    "settings"
+   ],
+   "source": "Settings",
+   "context": ""
+  },
+  {
+   "id": "3",
+   "key": [
+    "quit"
+   ],
+   "source": "Quit",
+   "context": ""
+  },
+  {
+   "id": "4",
+   "key": [
+    "hello"
+   ],
+   "source": "Welcome, {player}!",
+   "context": ""
+  },
+  {
+   "id": "5",
+   "key": [
+    "coins"
+   ],
+   "source": "You have %d coins.",
+   "context": ""
+  },
+  {
+   "id": "6",
+   "key": [
+    "warning"
+   ],
+   "source": "<b>Warning</b>",
+   "context": ""
+  },
+  {
+   "id": "7",
+   "key": [
+    "lines"
+   ],
+   "source": "First line\nSecond line",
+   "context": ""
+  },
+  {
+   "id": "8",
+   "key": [
+    "cancel"
+   ],
+   "source": "Cancel",
+   "context": ""
+  },
+  {
+   "id": "9",
+   "key": [
+    "apply"
+   ],
+   "source": "Apply",
+   "context": ""
+  }
+ ],
+ "entries": {
+  "0": {
+   "translation": "لعبة جديدة",
+   "contributor": "اختبار آلي A",
+   "updated": "2026-12-23T11:55:32.133Z",
+   "reviewed": false
+  },
+  "1": {
+   "translation": "متابعة",
+   "contributor": "اختبار آلي A",
+   "updated": "2026-12-23T11:55:32.133Z",
+   "reviewed": false
+  },
+  "2": {
+   "translation": "الإعدادات",
+   "contributor": "اختبار آلي A",
+   "updated": "2026-12-23T11:55:32.133Z",
+   "reviewed": false
+  },
+  "3": {
+   "translation": "خروج",
+   "contributor": "اختبار آلي A",
+   "updated": "2026-12-23T11:55:32.133Z",
+   "reviewed": false
+  },
+  "4": {
+   "translation": "مرحباً، {player}!",
+   "contributor": "اختبار آلي A",
+   "updated": "2026-12-23T11:55:32.133Z",
+   "reviewed": false
+  },
+  "5": {
+   "translation": "لديك %d عملات.",
+   "contributor": "اختبار آلي A",
+   "updated": "2026-12-23T11:55:32.133Z",
+   "reviewed": false
+  },
+  "6": {
+   "translation": "<b>تحذير</b>",
+   "contributor": "اختبار آلي A",
+   "updated": "2026-12-23T11:55:32.133Z",
+   "reviewed": false
+  },
+  "7": {
+   "translation": "السطر الأول\nالسطر الثاني",
+   "contributor": "اختبار آلي A",
+   "updated": "2026-12-23T11:55:32.133Z",
+   "reviewed": false
+  }
+ },
+ "conflicts": [],
+ "contributors": [
+  "اختبار آلي A"
+ ],
+ "created": "2026-12-23T11:55:32.133Z",
+ "updated": "2026-12-23T11:55:32.133Z",
+ "progress": {
+  "total": 10,
+  "translated": 8,
+  "percent": 80,
+  "conflicts": 0,
+  "in_game_verified": false
+ }
+}
