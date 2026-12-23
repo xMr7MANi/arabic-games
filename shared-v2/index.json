@@ -12,14 +12,14 @@
    },
    "progress": {
     "total": 10,
-    "translated": 8,
-    "percent": 80,
+    "translated": 10,
+    "percent": 100,
     "conflicts": 0,
     "in_game_verified": false
    },
-   "updated": "2026-12-23T11:55:32.133Z",
+   "updated": "2026-12-23T11:55:36.469Z",
    "file": "shared-v2/projects/8fc4b014b4187d326b720507763a4590867fb655f32a7c5e861069b3e53f0d6b.json",
-   "contributors": 1
+   "contributors": 2
   }
  ]
 }

@@ -138,18 +138,31 @@
    "contributor": "اختبار آلي A",
    "updated": "2026-12-23T11:55:32.133Z",
    "reviewed": false
+  },
+  "8": {
+   "translation": "إلغاء",
+   "contributor": "اختبار آلي B",
+   "updated": "2026-12-23T11:55:36.469Z",
+   "reviewed": false
+  },
+  "9": {
+   "translation": "تطبيق",
+   "contributor": "اختبار آلي B",
+   "updated": "2026-12-23T11:55:36.469Z",
+   "reviewed": false
   }
  },
  "conflicts": [],
  "contributors": [
-  "اختبار آلي A"
+  "اختبار آلي A",
+  "اختبار آلي B"
  ],
  "created": "2026-12-23T11:55:32.133Z",
- "updated": "2026-12-23T11:55:32.133Z",
+ "updated": "2026-12-23T11:55:36.469Z",
  "progress": {
   "total": 10,
-  "translated": 8,
-  "percent": 80,
+  "translated": 10,
+  "percent": 100,
   "conflicts": 0,
   "in_game_verified": false
  }
