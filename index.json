@@ -12,9 +12,13 @@
    "key": "gamemaker--deltarune",
    "name": "DELTARUNE (Chapter 1 & 2 DEMO)",
    "engine": "gamemaker",
-   "count": 4745,
-   "updated": "2026-12-22",
-   "file": "games/gamemaker--deltarune.json"
+   "count": 4754,
+   "updated": "2026-12-24",
+   "file": "games/gamemaker--deltarune.json",
+   "coverage": {
+    "translated": 4754,
+    "total": 5020
+   }
   },
   {
    "key": "godot--domekeeper",

@@ -4747,8 +4747,21 @@
   "Wow, who did that one? It's really good!": "وو، من فعل هذا؟ إنه حقاً جيد!",
   "Wait, why do YOU get to choose the name?": "Wait، لماذا أنت من يختار الاسم؟",
   "Hey. He didn't, Kris did.": "يا. هو لم يفعل، كريس فعل.",
-  "Yeah! It doesn't matter who MAY have written it!": "Yeah! لا يهم من كتبه!"
+  "Yeah! It doesn't matter who MAY have written it!": "Yeah! لا يهم من كتبه!",
+  "Lightners": "الـ Lightners",
+  "Hohoho... Well STEP on my BOOTS.": "هـهه... Well STEP on my BOOTS.",
+  "(You take the paper with \"LANCER\" written on the outside.)": "(You take the paper with \"لانسر\" written on the outside.)",
+  "(On the inside...) (It also says \"LANCER.\")": "(On the inside...) (It also says \"لانسر.\")",
+  "OK": "موافق",
+  "Would you like to start from Chapter 1?": "هل تود البدء من الفصل الأول؟",
+  "Quit": "خروج",
+  "Press Z and X to Punch!": "اضغط على Z و X للكم!",
+  "Would you like to check out UNDERTALE first?": "هل تود تجربة UNDERTALE أولاً؟"
  },
- "count": 4745,
- "updated": "2026-12-22"
+ "count": 4754,
+ "updated": "2026-12-24",
+ "coverage": {
+  "translated": 4754,
+  "total": 5020
+ }
 }
