@@ -1034,5 +1034,9 @@
   "Smash one enemy with a thundering blow.": "اسحق عدوًا بضربة مدوّية."
  },
  "count": 1029,
- "updated": "2026-12-24"
+ "updated": "2026-12-24",
+ "coverage": {
+  "translated": 1029,
+  "total": 1046
+ }
 }

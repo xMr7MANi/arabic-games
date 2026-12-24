@@ -62,7 +62,11 @@
    "engine": "rpgmaker_mv",
    "count": 1029,
    "updated": "2026-12-24",
-   "file": "games/rpgmakermv--wolf-s-gang.json"
+   "file": "games/rpgmakermv--wolf-s-gang.json",
+   "coverage": {
+    "translated": 1029,
+    "total": 1046
+   }
   }
  ]
 }
