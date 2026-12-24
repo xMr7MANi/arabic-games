@@ -55,6 +55,14 @@
    "count": 2071,
    "updated": "2026-12-20",
    "file": "games/unity--roadside-research.json"
+  },
+  {
+   "key": "rpgmakermv--wolf-s-gang",
+   "name": "Wolf's Gang",
+   "engine": "rpgmaker_mv",
+   "count": 1029,
+   "updated": "2026-12-24",
+   "file": "games/rpgmakermv--wolf-s-gang.json"
   }
  ]
 }
