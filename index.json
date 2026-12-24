@@ -60,11 +60,11 @@
    "key": "rpgmakermv--wolf-s-gang",
    "name": "Wolf's Gang",
    "engine": "rpgmaker_mv",
-   "count": 1029,
+   "count": 1034,
    "updated": "2026-12-24",
    "file": "games/rpgmakermv--wolf-s-gang.json",
    "coverage": {
-    "translated": 1029,
+    "translated": 1034,
     "total": 1046
    }
   }

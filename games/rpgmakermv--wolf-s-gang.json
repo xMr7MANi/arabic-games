@@ -1031,12 +1031,17 @@
   "Quick,\\. let's go!": "بسرعة،\\. لنذهب!",
   "Furiously attack an enemy with your blades and claws.": "هاجم عدوًا بشراسة بشفراتك ومخالبك.",
   "Magically burn an enemy.": "أحرق عدوًا بالسحر.",
-  "Smash one enemy with a thundering blow.": "اسحق عدوًا بضربة مدوّية."
+  "Smash one enemy with a thundering blow.": "اسحق عدوًا بضربة مدوّية.",
+  "???": "؟؟؟",
+  "Below are spaces for when you would like to display\nthings above skills when you open the menu.": "في الأسفل مساحات مخصصة لعرض\nالأشياء فوق المهارات عند فتح القائمة.",
+  "%1 %2 received!": "تم استلام %1 %2!",
+  "A very small and thin blade which can easily be hidden \namongst clothes.": "نصل صغير جداً ورقيق يمكن إخفاؤه بسهولة\nبين الملابس.",
+  "A terrifying weapon that can only be wielded by something very \nlarge.": "سلاح مرعب لا يمكن استخدامه إلا من قبل شيء\nضخم جداً."
  },
- "count": 1029,
+ "count": 1034,
  "updated": "2026-12-24",
  "coverage": {
-  "translated": 1029,
+  "translated": 1034,
   "total": 1046
  }
 }
