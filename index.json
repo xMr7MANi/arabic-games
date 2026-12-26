@@ -45,6 +45,18 @@
    "file": "games/unreal--helloneighbor2.json"
   },
   {
+   "key": "renpy--ourlife",
+   "name": "Our Life: Beginnings & Always",
+   "engine": "renpy",
+   "count": 28673,
+   "updated": "2026-12-26",
+   "file": "games/renpy--ourlife.json",
+   "coverage": {
+    "translated": 28673,
+    "total": 29130
+   }
+  },
+  {
    "key": "unity--risk",
    "name": "RISK: Global Domination",
    "engine": "unity",
