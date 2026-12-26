@@ -1,6 +1,18 @@
 {
  "games": [
   {
+   "key": "unity--cave-story-s-secret-santa",
+   "name": "Cave Story's Secret Santa",
+   "engine": "unity",
+   "count": 114,
+   "updated": "2026-12-26",
+   "file": "games/unity--cave-story-s-secret-santa.json",
+   "coverage": {
+    "translated": 113,
+    "total": 192
+   }
+  },
+  {
    "key": "unity--cities2",
    "name": "Cities Skylines II",
    "engine": "unity",
