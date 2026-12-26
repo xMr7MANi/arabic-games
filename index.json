@@ -73,6 +73,18 @@
    "file": "games/unity--roadside-research.json"
   },
   {
+   "key": "unity--the-supper",
+   "name": "The Supper",
+   "engine": "unity",
+   "count": 313,
+   "updated": "2026-12-26",
+   "file": "games/unity--the-supper.json",
+   "coverage": {
+    "translated": 313,
+    "total": 386
+   }
+  },
+  {
    "key": "rpgmakermv--wolf-s-gang",
    "name": "Wolf's Gang",
    "engine": "rpgmaker_mv",
