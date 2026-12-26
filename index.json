@@ -73,6 +73,18 @@
    "file": "games/unity--roadside-research.json"
   },
   {
+   "key": "unity--steamworkshopuploader",
+   "name": "SCP: Containment Breach Multiplayer",
+   "engine": "unity",
+   "count": 20,
+   "updated": "2026-12-26",
+   "file": "games/unity--steamworkshopuploader.json",
+   "coverage": {
+    "translated": 20,
+    "total": 20
+   }
+  },
+  {
    "key": "unity--the-supper",
    "name": "The Supper",
    "engine": "unity",

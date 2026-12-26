@@ -1,0 +1,33 @@
+{
+ "key": "unity--steamworkshopuploader",
+ "name": "SCP: Containment Breach Multiplayer",
+ "engine": "unity",
+ "entries": {
+  "DON'T TOUCH ME!": "لا تلمسني!",
+  "My New Mod Pack": "حزمة التعديلات الجديدة الخاصة بي",
+  "Bad modpack name: ": "اسم حزمة التعديلات سيء:",
+  "Creating new item...": "جاري إنشاء عنصر جديد...",
+  "Description goes here": "الوصف يوضع هنا",
+  "Saved modpack to file: ": "تم حفظ حزمة التعديلات في الملف:",
+  "The number of players playing your game: ": "عدد اللاعبين الذين يلعبون لعبتك:",
+  "You already have a Steam Workshop item with that name.": "لديك بالفعل عنصر على ورشة ستيم بهذا الاسم.",
+  "The file was already successfully uploaded. Please refresh.": "تم رفع الملف بنجاح بالفعل. يرجى التحديث.",
+  "The workshop server hosting the content is having issues - please retry.": "خادم الورشة المستضيف للمحتوى يواجه مشكلات - يرجى إعادة المحاولة.",
+  "You have exceeded your Steam Cloud quota. Remove some items and try again.": "لقد تجاوزت حصة سحابة ستيم الخاصة بك. قم بإزالة بعض العناصر وحاول مرة أخرى.",
+  "There was a problem trying to save the title and description. Access was denied.": "حدث مشكلة أثناء محاولة حفظ العنوان ووصف. تم رفض الوصول.",
+  "You need to accept the Steam Workshop legal agreement for this game before you can upload items!": "يجب عليك قبول اتفاقية ورشة ستيم القانونية لهذه اللعبة قبل أن تتمكن من رفع العناصر!",
+  "You don't have permission to upload content to this hub because they have an active VAC or Game ban.": "ليس لديك إذن لرفع المحتوى إلى هذا المركز بسبب وجود حظر VAC أو حظر لعب نشط.",
+  "Due to a recent password or email change, you are not allowed to upload new content. Usually this restriction will expire in 5 days, but can last up to 30 days if the account has been inactive recently. ": "بسبب تغيير حديث في كلمة المرور أو البريد الإلكتروني، لا يُسمح لك بررفع محتوى جديد. عادةً ما تنتهي صلاحية هذا القيد في غضون 5 أيام، ولكن يمكن أن تستمر لمدة تصل إلى 30 يومًا إذا كان الحساب غير نشط مؤخرًا.",
+  "Option A": "الخيار أ",
+  "Wrote to ": "تمت الكتابة إلى",
+  "Not Walkable": "غير قابل للمشي",
+  "Cancel": "إلغاء",
+  "Normal": "عادي"
+ },
+ "coverage": {
+  "translated": 20,
+  "total": 20
+ },
+ "count": 20,
+ "updated": "2026-12-26"
+}
