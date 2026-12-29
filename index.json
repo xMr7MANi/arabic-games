@@ -113,6 +113,18 @@
    }
   },
   {
+   "key": "gettextmo--tmforever",
+   "name": "TrackMania Nations Forever",
+   "engine": "gettext_mo",
+   "count": 289,
+   "updated": "2026-12-29",
+   "file": "games/gettextmo--tmforever.json",
+   "coverage": {
+    "translated": 289,
+    "total": 310
+   }
+  },
+  {
    "key": "rpgmakermv--wolf-s-gang",
    "name": "Wolf's Gang",
    "engine": "rpgmaker_mv",
