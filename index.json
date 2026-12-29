@@ -49,6 +49,18 @@
    "file": "games/unity--emily-is-away.json"
   },
   {
+   "key": "source--hl2",
+   "name": "Estranged: Act I",
+   "engine": "source",
+   "count": 1056,
+   "updated": "2026-12-29",
+   "file": "games/source--hl2.json",
+   "coverage": {
+    "translated": 1056,
+    "total": 1168
+   }
+  },
+  {
    "key": "unreal--helloneighbor2",
    "name": "Hello Neighbor 2",
    "engine": "unreal",
