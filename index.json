@@ -117,6 +117,18 @@
    }
   },
   {
+   "key": "simutrans--simutrans",
+   "name": "Simutrans",
+   "engine": "simutrans",
+   "count": 32,
+   "updated": "2026-12-30",
+   "file": "games/simutrans--simutrans.json",
+   "coverage": {
+    "translated": 32,
+    "total": 596
+   }
+  },
+  {
    "key": "source--stanley",
    "name": "The Stanley Parable Demo",
    "engine": "source",
