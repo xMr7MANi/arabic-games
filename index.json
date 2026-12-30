@@ -64,11 +64,11 @@
    "key": "unreal--helloneighbor2",
    "name": "Hello Neighbor 2",
    "engine": "unreal",
-   "count": 444,
+   "count": 445,
    "updated": "2026-12-30",
    "file": "games/unreal--helloneighbor2.json",
    "coverage": {
-    "translated": 444,
+    "translated": 445,
     "total": 478
    }
   },
