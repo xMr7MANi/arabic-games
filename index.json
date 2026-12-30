@@ -120,11 +120,11 @@
    "key": "simutrans--simutrans",
    "name": "Simutrans",
    "engine": "simutrans",
-   "count": 392,
+   "count": 535,
    "updated": "2026-12-30",
    "file": "games/simutrans--simutrans.json",
    "coverage": {
-    "translated": 392,
+    "translated": 535,
     "total": 596
    }
   },
