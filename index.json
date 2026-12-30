@@ -73,6 +73,18 @@
    }
   },
   {
+   "key": "naev--naev",
+   "name": "Naev",
+   "engine": "naev",
+   "count": 17079,
+   "updated": "2026-12-30",
+   "file": "games/naev--naev.json",
+   "coverage": {
+    "translated": 17079,
+    "total": 21151
+   }
+  },
+  {
    "key": "renpy--ourlife",
    "name": "Our Life: Beginnings & Always",
    "engine": "renpy",
