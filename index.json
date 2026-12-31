@@ -13,6 +13,23 @@
    }
   },
   {
+   "key": "package--b384860031d6b9202858bdcb52ccac9ccf4ca42c85e1df25e557cdd517bb9cfa",
+   "game_key": "source2--deskjob",
+   "file": "packages/b384860031d6b9202858bdcb52ccac9ccf4ca42c85e1df25e557cdd517bb9cfa.json",
+   "revision": "b384860031d6b9202858bdcb52ccac9ccf4ca42c85e1df25e557cdd517bb9cfa",
+   "build": "steam-1902490-8302839",
+   "name": "Aperture Desk Job",
+   "engine": "source2",
+   "count": 87,
+   "coverage": {
+    "translated": 87,
+    "total": 88
+   },
+   "updated": "2026-12-31",
+   "verified_count": 1,
+   "problem_count": 0
+  },
+  {
    "key": "unity--cave-story-s-secret-santa",
    "name": "Cave Story's Secret Santa",
    "engine": "unity",
