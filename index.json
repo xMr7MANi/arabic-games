@@ -1,6 +1,18 @@
 {
  "games": [
   {
+   "key": "source2--deskjob",
+   "name": "Aperture Desk Job",
+   "engine": "source2",
+   "count": 87,
+   "updated": "2026-12-31",
+   "file": "games/source2--deskjob.json",
+   "coverage": {
+    "translated": 87,
+    "total": 88
+   }
+  },
+  {
    "key": "unity--cave-story-s-secret-santa",
    "name": "Cave Story's Secret Santa",
    "engine": "unity",
